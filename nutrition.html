@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutrition Passport - SOBA Companion Portal</title>
+  <meta name="description" content="Trace your Soba daily ritual batch. Access chemical purity tests, heavy metal screening, active compound verification, and local Sri Lankan harvest sourcing maps.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Shared Header -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <img src="images/Soba-Logo.png" alt="Soba Logo" class="logo-text">
+        <!-- <span class="logo-tag">Companion</span> -->
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Dashboard</a></li>
+          <li><a href="nutrition.html" class="nav-link active">Nutrition Passport</a></li>
+          <li><a href="ingredients.html" class="nav-link">Ingredients</a></li>
+          <li><a href="ritualstory.html" class="nav-link">Ritual Story</a></li>
+          <li><a href="subscription.html" class="nav-link">Subscription</a></li>
+          <li><a href="notifications.html" class="nav-link">Notifications</a></li>
+          <li><a href="account.html" class="nav-link">Account</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="notifications.html" class="action-btn" aria-label="Notifications center">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          <span class="badge-count">4</span>
+        </a>
+        <a href="account.html" aria-label="Profile settings">
+          <img src="images/profile_avatar.png" alt="User avatar profile picture" class="profile-avatar-nav">
+        </a>
+        <button class="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    
+    <!-- Breadcrumbs -->
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="index.html">Dashboard</a>
+      <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      <span class="current">Nutrition Passport</span>
+    </nav>
+
+    <!-- Page Header -->
+    <section style="margin-bottom: 3rem;">
+      <span class="badge badge-accent" style="margin-bottom: 0.5rem;">Batch Tracker</span>
+      <h1 style="margin-bottom: 0.5rem;">Traceable Nutrition Passport</h1>
+      <p style="max-width: 700px; margin-bottom: 0;">Soba stands for complete botanical transparency. Every single jar is back-traced to its agricultural cooperative, heavy metal lab screening, active compound levels, and exact blending timeline.</p>
+    </section>
+
+    <!-- Passport Metadata Bar -->
+    <div class="nutrition-header-bar" role="region" aria-label="Active Batch Details">
+      <div class="passport-meta-item">
+        <span class="passport-meta-label">Active Batch</span>
+        <span class="passport-meta-val">#SB-2026-07A</span>
+      </div>
+      <div class="passport-meta-item">
+        <span class="passport-meta-label">Manufacturing Date</span>
+        <span class="passport-meta-val">July 10, 2026</span>
+      </div>
+      <div class="passport-meta-item">
+        <span class="passport-meta-label">Expiry Date</span>
+        <span class="passport-meta-val">July 10, 2027</span>
+      </div>
+    </div>
+
+    <!-- QA Verification Badges -->
+    <div class="passport-qa-badges" role="region" aria-label="Quality Verification Certifications">
+      <div class="qa-badge-card">
+        <div class="qa-badge-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        </div>
+        <div class="qa-badge-info">
+          <h4>Heavy Metals Safe</h4>
+          <span>ICP-MS Tested</span>
+        </div>
+      </div>
+
+      <div class="qa-badge-card">
+        <div class="qa-badge-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+        </div>
+        <div class="qa-badge-info">
+          <h4>100% Organic</h4>
+          <span>SGS Certified</span>
+        </div>
+      </div>
+
+      <div class="qa-badge-card">
+        <div class="qa-badge-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+        </div>
+        <div class="qa-badge-info">
+          <h4>Micro-Tested</h4>
+          <span>Zero pathogen load</span>
+        </div>
+      </div>
+
+      <div class="qa-badge-card">
+        <div class="qa-badge-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+        </div>
+        <div class="qa-badge-info">
+          <h4>Purity Verified</h4>
+          <span>No fillers or sugars</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sourcing & Map Section -->
+    <section style="margin-bottom: 4rem;" aria-labelledby="sourcing-heading">
+      <div class="section-header">
+        <h2 id="sourcing-heading">Botanical Crop Sourcing Map</h2>
+        <span class="badge badge-primary">Interactive Map</span>
+      </div>
+
+      <div class="sourcing-layout">
+        <!-- Interactive SVG map -->
+        <div class="map-container">
+          <svg class="sri-lanka-map" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg" aria-label="Interactive sourcing map of Sri Lanka">
+            <!-- Simplified Island Shape divided into provinces/clickable segments -->
+            <!-- North region -->
+            <path id="north-province" class="map-region" d="M100 20 C115 30, 125 50, 120 75 C115 90, 100 90, 95 80 C90 70, 75 75, 80 60 C85 45, 90 25, 100 20 Z" />
+            <!-- West/North-West region (Kurunegala/Gampaha) -->
+            <path id="kurunegala" class="map-region active-source" data-region="kurunegala" d="M80 60 C82 80, 88 100, 75 120 C60 135, 52 165, 52 180 C60 178, 70 170, 80 155 C90 140, 95 120, 95 100 C92 90, 88 75, 80 60 Z" />
+            <!-- Central region (Kandy) -->
+            <path id="kandy" class="map-region active-source" data-region="kandy" d="M95 100 C95 120, 90 140, 80 155 C90 170, 110 175, 125 160 C135 140, 138 115, 120 100 C110 90, 100 90, 95 100 Z" />
+            <!-- South East region (Hambantota) -->
+            <path id="hambantota" class="map-region active-source" data-region="hambantota" d="M125 160 C110 175, 90 170, 80 155 C78 190, 82 220, 95 245 C115 250, 135 240, 145 220 C150 195, 140 175, 125 160 Z" />
+            <!-- South region (Matara/Southern Coast) -->
+            <path id="matara" class="map-region active-source" data-region="matara" d="M80 155 C82 175, 78 200, 75 220 C70 240, 78 260, 95 265 C95 255, 95 245, 95 245 C82 220, 78 190, 80 155 Z" />
+
+            <!-- Interactive Marker Pins -->
+            <!-- Kurunegala gotukola pin -->
+            <circle class="map-marker" cx="76" cy="115" r="5" data-region="kurunegala" aria-label="Gotukola region marker" />
+            <!-- Kandy spice pin -->
+            <circle class="map-marker" cx="108" cy="138" r="5" data-region="kandy" aria-label="Cinnamon and Cardamom region marker" />
+            <!-- Hambantota kurakkan pin -->
+            <circle class="map-marker" cx="118" cy="215" r="5" data-region="hambantota" aria-label="Kurakkan region marker" />
+            <!-- Matara coconut pin -->
+            <circle class="map-marker" cx="88" cy="248" r="5" data-region="matara" aria-label="Coconut region marker" />
+          </svg>
+        </div>
+
+        <!-- Sourcing Info Panel -->
+        <div class="sourcing-info-panel">
+          <div class="sourcing-info-placeholder">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            <h3>Select a Region on the Map</h3>
+            <p>Click on the highlighted green regions or terracotta pins of Sri Lanka to view local cooperative profiles and purity details.</p>
+          </div>
+
+          <div class="sourcing-details">
+            <h3 class="sourcing-title">Kurunegala Sourcing Region</h3>
+            <span class="sourcing-subtitle">Gotukola (Centella asiatica)</span>
+            <p class="sourcing-description">Sourced from small family-owned forest gardens where Gotukola grows under natural canopy shade, keeping the leaves tender and nutrient dense.</p>
+            
+            <div class="sourcing-stats">
+              <div class="stat-item">
+                <span class="stat-label">Cooperative</span>
+                <span class="stat-value cooperative-val">Wayamba Herb Cultivation Alliance</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Altitude</span>
+                <span class="stat-value altitude-val">120m</span>
+              </div>
+            </div>
+
+            <div style="border-top: 1px solid var(--color-border-light); padding-top: 1rem;">
+              <span class="stat-label">Purity Metric</span>
+              <p class="purity-val" style="font-weight: 700; margin-bottom: 0; color: var(--color-primary);">99.4% Active compound extract, 100% Organically Certified</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lab Testing & Facts Section -->
+    <div class="nutrition-grid">
+      <!-- Nutrition Facts Panel -->
+      <section aria-labelledby="nutrition-facts-heading">
+        <div class="section-header" style="margin-bottom: 1rem;">
+          <h2 id="nutrition-facts-heading" style="font-size: 1.6rem;">Ayurvedic Nutrition Facts</h2>
+        </div>
+        
+        <div class="nutrition-facts-card">
+          <h3>Nutrition Facts</h3>
+          <div class="nf-serving">Serving Size: 1 Scoop (10g) / Servings Per Jar: 30</div>
+          
+          <div class="nf-calories-row">
+            <span>Calories</span>
+            <span>34 kcal</span>
+          </div>
+          
+          <div class="nf-dv-header">% Daily Value *</div>
+          
+          <div class="nf-row bold">
+            <span>Total Fat 0.8g</span>
+            <span class="dv">1%</span>
+          </div>
+          <div class="nf-row indent">
+            <span>Saturated Fat 0.6g</span>
+            <span class="dv">3%</span>
+          </div>
+          <div class="nf-row indent">
+            <span>MCTs (Medium-chain) 0.5g</span>
+            <span class="dv">†</span>
+          </div>
+          <div class="nf-row bold">
+            <span>Sodium 12mg</span>
+            <span class="dv">1%</span>
+          </div>
+          <div class="nf-row bold">
+            <span>Total Carbohydrate 5.6g</span>
+            <span class="dv">2%</span>
+          </div>
+          <div class="nf-row indent">
+            <span>Dietary Fiber 3.2g</span>
+            <span class="dv">11%</span>
+          </div>
+          <div class="nf-row indent">
+            <span>Total Sugars 0.2g</span>
+            <span class="dv">†</span>
+          </div>
+          <div class="nf-row bold">
+            <span>Protein 1.1g</span>
+            <span class="dv">2%</span>
+          </div>
+          <div class="nf-row bold" style="border-bottom: 5px solid #000;">
+            <span>Calcium 180mg</span>
+            <span class="dv">18%</span>
+          </div>
+          
+          <div class="nf-row bold" style="border-bottom: 0;">
+            <span>Iron 2.4mg</span>
+            <span class="dv">13%</span>
+          </div>
+          <div class="nf-row bold" style="border-bottom: 0;">
+            <span>Vitamin A 96mcg</span>
+            <span class="dv">10%</span>
+          </div>
+          <div class="nf-row bold" style="border-bottom: 0;">
+            <span>Bioactive Asiaticosides 125mg</span>
+            <span class="dv">†</span>
+          </div>
+
+          <div class="nf-footnote">
+            * The % Daily Value (DV) tells you how much a nutrient in a serving of food contributes to a daily diet. 2,000 calories a day is used for general nutrition advice.<br>
+            † Daily Value not established.
+          </div>
+        </div>
+      </section>
+
+      <!-- Detailed Lab Screening Reports -->
+      <section aria-labelledby="lab-reports-heading" style="display: flex; flex-direction: column; justify-content: space-between;">
+        <div>
+          <div class="section-header">
+            <h2 id="lab-reports-heading">Lab Purity Screening</h2>
+            <span class="badge badge-accent">Batch Passed</span>
+          </div>
+          <p>Every Soba batch is screened by independent labs using Inductively Coupled Plasma Mass Spectrometry (ICP-MS) and High-Performance Liquid Chromatography (HPLC) to verify total mineral composition and zero toxins.</p>
+          
+          <table class="lab-reports-table">
+            <thead>
+              <tr>
+                <th>Test Parameter</th>
+                <th>Soba Limit (Safety Threshold)</th>
+                <th>Batch #SB-2026-07A Status</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="font-weight: 700;">Lead (Pb)</td>
+                <td>&lt; 0.5 ppm</td>
+                <td><span class="badge badge-success">Passed</span></td>
+                <td>0.02 ppm</td>
+              </tr>
+              <tr>
+                <td style="font-weight: 700;">Cadmium (Cd)</td>
+                <td>&lt; 0.3 ppm</td>
+                <td><span class="badge badge-success">Passed</span></td>
+                <td>0.01 ppm</td>
+              </tr>
+              <tr>
+                <td style="font-weight: 700;">Arsenic (As)</td>
+                <td>&lt; 0.5 ppm</td>
+                <td><span class="badge badge-success">Passed</span></td>
+                <td>0.04 ppm</td>
+              </tr>
+              <tr>
+                <td style="font-weight: 700;">Mercury (Hg)</td>
+                <td>&lt; 0.1 ppm</td>
+                <td><span class="badge badge-success">Passed</span></td>
+                <td>Undetected</td>
+              </tr>
+              <tr>
+                <td style="font-weight: 700;">Asiaticosides (Gotukola strength)</td>
+                <td>&gt; 1.0% dry weight</td>
+                <td><span class="badge badge-success">Passed</span></td>
+                <td>1.28% wt</td>
+              </tr>
+              <tr>
+                <td style="font-weight: 700;">Moisture Content</td>
+                <td>&lt; 8.0%</td>
+                <td><span class="badge badge-success">Passed</span></td>
+                <td>5.4%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Production Timeline Card -->
+        <article class="card timeline-card" style="margin-top: 2rem;" aria-labelledby="timeline-title">
+          <h3 id="timeline-title" class="card-title" style="margin-bottom: 1.5rem;">Batch Production Timeline</h3>
+          <div class="timeline">
+            
+            <div class="timeline-step">
+              <div class="timeline-step-icon">1</div>
+              <div class="timeline-step-content">
+                <div class="timeline-step-title">
+                  Harvest Sourcing
+                  <span class="timeline-step-date">July 2, 2026</span>
+                </div>
+                <p style="font-size: 0.85rem; margin: 0; color: var(--color-text-muted);">Crops harvested across Wayamba, Ruhuna, and Galle organic collectives at dawn.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step">
+              <div class="timeline-step-icon">2</div>
+              <div class="timeline-step-content">
+                <div class="timeline-step-title">
+                  Cold Dehydration
+                  <span class="timeline-step-date">July 5, 2026</span>
+                </div>
+                <p style="font-size: 0.85rem; margin: 0; color: var(--color-text-muted);">Dehydrated below 40°C in ISO-certified drying rooms to conserve vitamins and oils.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step">
+              <div class="timeline-step-icon">3</div>
+              <div class="timeline-step-content">
+                <div class="timeline-step-title">
+                  Blending & Lab verification
+                  <span class="timeline-step-date">July 8, 2026</span>
+                </div>
+                <p style="font-size: 0.85rem; margin: 0; color: var(--color-text-muted);">Milled, blended into final Soba formula, and samples dispatched to Analytical labs.</p>
+              </div>
+            </div>
+
+            <div class="timeline-step">
+              <div class="timeline-step-icon">4</div>
+              <div class="timeline-step-content">
+                <div class="timeline-step-title">
+                  Sealed & Packaged
+                  <span class="timeline-step-date">July 10, 2026</span>
+                </div>
+                <p style="font-size: 0.85rem; margin: 0; color: var(--color-text-muted);">Sealed inside glass UV-protective jars, batch coded, and cleared for dispatch.</p>
+              </div>
+            </div>
+
+          </div>
+        </article>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;">
+          <img src="images/Soba-Logo-Cube.png" alt="Soba Cube" style="height: 34px; width: auto; filter: brightness(0) invert(1);">
+          <img src="images/Soba-Logo.png" alt="Soba Logo" style="height: 20px; width: auto; filter: brightness(0) invert(1);">
+        </div>
+        <p>Honoring Sri Lankan natural heritage and Ayurvedic wisdom. Crafted for daily modern vitality.</p>
+      </div>
+      
+      <div class="footer-links-col">
+        <h4>Companion Portal</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Dashboard</a></li>
+          <li><a href="nutrition.html">Nutrition Passport</a></li>
+          <li><a href="ingredients.html">Ingredients Library</a></li>
+          <li><a href="ritualstory.html">Daily Ritual Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Subscription & Help</h4>
+        <ul class="footer-links">
+          <li><a href="subscription.html">Manage Subscription</a></li>
+          <li><a href="account.html">Account Settings</a></li>
+          <li><a href="notifications.html">Notifications Inbox</a></li>
+          <li><a href="#">Support Hub</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Wellness Whispers</h4>
+        <p>Subscribe to receive seasonal Ayurvedic guides and crop sourcing updates.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to Newsletter!');">
+          <input type="email" placeholder="Your email address" class="newsletter-input" required aria-label="Email for Newsletter">
+          <button type="submit" class="btn-icon" aria-label="Subscribe button">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Soba Wellness Ceylon (Pvt) Ltd. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Twitter">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.4 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

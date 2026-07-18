@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Settings - SOBA Companion Portal</title>
+  <meta name="description" content="Manage your Soba Companion account details. Customize flavor pre-selections, interface themes, languages, notification switches, and profile coordinates.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Shared Header -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <img src="images/Soba-Logo.png" alt="Soba Logo" class="logo-text">
+        <!-- <span class="logo-tag">Companion</span> -->
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Dashboard</a></li>
+          <li><a href="nutrition.html" class="nav-link">Nutrition Passport</a></li>
+          <li><a href="ingredients.html" class="nav-link">Ingredients</a></li>
+          <li><a href="ritualstory.html" class="nav-link">Ritual Story</a></li>
+          <li><a href="subscription.html" class="nav-link">Subscription</a></li>
+          <li><a href="notifications.html" class="nav-link">Notifications</a></li>
+          <li><a href="account.html" class="nav-link active">Account</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="notifications.html" class="action-btn" aria-label="Notifications center">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          <span class="badge-count">4</span>
+        </a>
+        <a href="account.html" aria-label="Profile settings">
+          <img src="images/profile_avatar.png" alt="User avatar profile picture" class="profile-avatar-nav">
+        </a>
+        <button class="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    
+    <!-- Breadcrumbs -->
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="index.html">Dashboard</a>
+      <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      <span class="current">Account settings</span>
+    </nav>
+
+    <!-- Account Dashboard Layout -->
+    <div class="account-layout">
+      
+      <!-- Left Navigation Card -->
+      <aside class="card account-nav-card">
+        <div class="account-profile-summary">
+          <img src="images/profile_avatar.png" alt="User Avatar Profile picture" class="profile-avatar-large">
+          <h3 style="font-size:1.25rem;">Vihaga Gimhana</h3>
+          <span style="font-size:0.8rem; color:var(--color-text-muted);">Member since March 2026</span>
+        </div>
+        
+        <nav aria-label="Settings categories">
+          <ul class="account-nav-list">
+            <li class="account-nav-item active" data-panel="panel-profile">
+              <button>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                Profile Settings
+              </button>
+            </li>
+            <li class="account-nav-item" data-panel="panel-preferences">
+              <button>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
+                Portal Preferences
+              </button>
+            </li>
+            <li class="account-nav-item" data-panel="panel-security">
+              <button>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                Security & Toggles
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Right Tab Panels -->
+      <section class="account-panels" aria-label="Settings panels">
+        
+        <!-- Panel 1: Profile Information -->
+        <article id="panel-profile" class="card account-panel active" aria-labelledby="profile-heading">
+          <h2 id="profile-heading" class="card-title" style="font-size:1.8rem; margin-bottom: 1.5rem;">Profile Information</h2>
+          
+          <form id="account-profile-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="acc-name" class="form-label">Full Name</label>
+                <input type="text" id="acc-name" class="form-control" value="Vihaga Gimhana" required>
+              </div>
+              <div class="form-group">
+                <label for="acc-email" class="form-label">Email Address</label>
+                <input type="email" id="acc-email" class="form-control" value="vihaga.gimhana@nibm.lk" required>
+              </div>
+              <div class="form-group">
+                <label for="acc-phone" class="form-label">Phone Number</label>
+                <input type="tel" id="acc-phone" class="form-control" value="+94 77 123 4567">
+              </div>
+              <div class="form-group">
+                <label for="acc-address" class="form-label">Shipping Street Address</label>
+                <input type="text" id="acc-address" class="form-control" value="128 Galle Road, Colombo 03" required>
+              </div>
+              <div class="form-group">
+                <label for="acc-city" class="form-label">City</label>
+                <input type="text" id="acc-city" class="form-control" value="Colombo" required>
+              </div>
+              <div class="form-group">
+                <label for="acc-postal" class="form-label">Postal / Zip Code</label>
+                <input type="text" id="acc-postal" class="form-control" value="00300" required>
+              </div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Save Profile Changes</button>
+          </form>
+
+          <!-- Account stats inside Profile info -->
+          <div style="margin-top: 3rem; border-top: 1px solid var(--color-border-light); padding-top: 2rem;">
+            <h3 style="font-size: 1.3rem; margin-bottom: 1.25rem;">Subscriber Statistics</h3>
+            <div class="account-stats-grid">
+              <div class="stat-card">
+                <div class="stat-card-val">120</div>
+                <div class="stat-card-lbl">Days Active</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-card-val">4 Jars</div>
+                <div class="stat-card-lbl">Refills Received</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-card-val">1.2 kg</div>
+                <div class="stat-card-lbl">Carbon Offset</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Panel 2: Portal Preferences -->
+        <article id="panel-preferences" class="card account-panel" aria-labelledby="preferences-heading">
+          <h2 id="preferences-heading" class="card-title" style="font-size:1.8rem; margin-bottom: 1.5rem;">User Preferences</h2>
+          
+          <form id="account-preferences-form">
+            <!-- Saved Flavours variant selection -->
+            <div class="form-group" style="margin-bottom: 2rem;">
+              <span class="form-label">Favorite Flavour Pre-selection</span>
+              <p style="font-size:0.85rem; color:var(--color-text-muted); margin-bottom: 0.75rem;">This selection acts as your default variant for upcoming refill boxes unless skipped or changed.</p>
+              
+              <div class="flavour-swatches">
+                <div class="flavour-swatch active">
+                  <div class="flavour-swatch-color" style="background-color: #3e2723;"></div>
+                  <span class="flavour-swatch-name">Coffee Brew</span>
+                </div>
+                <div class="flavour-swatch">
+                  <div class="flavour-swatch-color" style="background-color: #ffb300;"></div>
+                  <span class="flavour-swatch-name">Golden Spice</span>
+                </div>
+                <div class="flavour-swatch">
+                  <div class="flavour-swatch-color" style="background-color: #795548;"></div>
+                  <span class="flavour-swatch-name">Classic Cacao</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interface Theme Preferences -->
+            <div class="form-group" style="margin-bottom: 2rem;">
+              <span class="form-label">Portal Visual Theme</span>
+              <div class="theme-pref-group" style="margin-top: 0.5rem;">
+                <button type="button" class="theme-btn active">Calm Beige (Organic)</button>
+                <button type="button" class="theme-btn">Modern Light (Clean)</button>
+                <button type="button" class="theme-btn">Deep Forest (Dark)</button>
+              </div>
+            </div>
+
+            <!-- Language Preferences -->
+            <div class="form-grid" style="margin-bottom: 1.5rem;">
+              <div class="form-group">
+                <label for="acc-lang" class="form-label">Preferred Portal Language</label>
+                <select id="acc-lang" class="form-control">
+                  <option selected>English</option>
+                  <option>Sinhala (සිංහල)</option>
+                  <option>Tamil (தமிழ்)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="acc-currency" class="form-label">Preferred Currency</label>
+                <select id="acc-currency" class="form-control">
+                  <option selected>USD ($)</option>
+                  <option>LKR (Rs.)</option>
+                  <option>EUR (€)</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Save Preferences</button>
+          </form>
+        </article>
+
+        <!-- Panel 3: Security & Notification Preferences -->
+        <article id="panel-security" class="card account-panel" aria-labelledby="security-heading">
+          <h2 id="security-heading" class="card-title" style="font-size:1.8rem; margin-bottom: 1.5rem;">Security & Toggles</h2>
+          
+          <!-- Notification Preferences toggles -->
+          <div style="margin-bottom: 3rem;">
+            <h3 style="font-size: 1.25rem; border-bottom: 1px solid var(--color-border-light); padding-bottom: 0.5rem; margin-bottom: 1rem;">Notification Switches</h3>
+            
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <span class="toggle-label">Lab QA Analysis Alerts</span>
+                <span class="toggle-desc">Get notified immediately when your batch reports are published.</span>
+              </div>
+              <label class="switch" aria-label="Toggle Lab QA Alerts">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <span class="toggle-label">Refill Rhythm Reminders</span>
+                <span class="toggle-desc">Receive packing and shipping alerts 3 days prior to dispatch.</span>
+              </div>
+              <label class="switch" aria-label="Toggle Refill Rhythm Reminders">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="toggle-row">
+              <div class="toggle-info">
+                <span class="toggle-label">Seasonal Wellness Stories</span>
+                <span class="toggle-desc">Get weekly Ayurvedic guides and botanical histories.</span>
+              </div>
+              <label class="switch" aria-label="Toggle Seasonal Wellness Stories">
+                <input type="checkbox">
+                <span class="slider"></span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Password update form -->
+          <div>
+            <h3 style="font-size: 1.25rem; border-bottom: 1px solid var(--color-border-light); padding-bottom: 0.5rem; margin-bottom: 1.5rem;">Update Security Password</h3>
+            <form id="account-security-form">
+              <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label for="acc-current-pass" class="form-label">Current Security Password</label>
+                <input type="password" id="acc-current-pass" class="form-control" required>
+              </div>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="acc-new-pass" class="form-label">New Password</label>
+                  <input type="password" id="acc-new-pass" class="form-control" required>
+                </div>
+                <div class="form-group">
+                  <label for="acc-confirm-pass" class="form-label">Confirm New Password</label>
+                  <input type="password" id="acc-confirm-pass" class="form-control" required>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Update Password</button>
+            </form>
+          </div>
+        </article>
+
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;">
+          <img src="images/Soba-Logo-Cube.png" alt="Soba Cube" style="height: 34px; width: auto; filter: brightness(0) invert(1);">
+          <img src="images/Soba-Logo.png" alt="Soba Logo" style="height: 20px; width: auto; filter: brightness(0) invert(1);">
+        </div>
+        <p>Honoring Sri Lankan natural heritage and Ayurvedic wisdom. Crafted for daily modern vitality.</p>
+      </div>
+      
+      <div class="footer-links-col">
+        <h4>Companion Portal</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Dashboard</a></li>
+          <li><a href="nutrition.html">Nutrition Passport</a></li>
+          <li><a href="ingredients.html">Ingredients Library</a></li>
+          <li><a href="ritualstory.html">Daily Ritual Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Subscription & Help</h4>
+        <ul class="footer-links">
+          <li><a href="subscription.html">Manage Subscription</a></li>
+          <li><a href="account.html">Account Settings</a></li>
+          <li><a href="notifications.html">Notifications Inbox</a></li>
+          <li><a href="#">Support Hub</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Wellness Whispers</h4>
+        <p>Subscribe to receive seasonal Ayurvedic guides and crop sourcing updates.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to Newsletter!');">
+          <input type="email" placeholder="Your email address" class="newsletter-input" required aria-label="Email for Newsletter">
+          <button type="submit" class="btn-icon" aria-label="Subscribe button">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Soba Wellness Ceylon (Pvt) Ltd. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Twitter">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

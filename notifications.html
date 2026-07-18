@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notification Center - SOBA Companion Portal</title>
+  <meta name="description" content="Access your Soba Companion notifications. Track batch QA testing, upcoming delivery deadlines, flavor releases, and loyalty points rewards.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Shared Header -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <img src="images/Soba-Logo.png" alt="Soba Logo" class="logo-text">
+        <!-- <span class="logo-tag">Companion</span> -->
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Dashboard</a></li>
+          <li><a href="nutrition.html" class="nav-link">Nutrition Passport</a></li>
+          <li><a href="ingredients.html" class="nav-link">Ingredients</a></li>
+          <li><a href="ritualstory.html" class="nav-link">Ritual Story</a></li>
+          <li><a href="subscription.html" class="nav-link">Subscription</a></li>
+          <li><a href="notifications.html" class="nav-link active">Notifications</a></li>
+          <li><a href="account.html" class="nav-link">Account</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="notifications.html" class="action-btn" aria-label="Notifications center">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          <span class="badge-count">4</span>
+        </a>
+        <a href="account.html" aria-label="Profile settings">
+          <img src="images/profile_avatar.png" alt="User avatar profile picture" class="profile-avatar-nav">
+        </a>
+        <button class="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    
+    <!-- Breadcrumbs -->
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="index.html">Dashboard</a>
+      <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      <span class="current">Notifications</span>
+    </nav>
+
+    <!-- Page Header & Controls -->
+    <section class="notifications-layout">
+      <div class="notifications-controls">
+        <div>
+          <span class="badge badge-accent" style="margin-bottom: 0.5rem;">Alert Center</span>
+          <h1 style="margin-bottom: 0.5rem; font-size: 2.2rem;">Your Soba Notifications</h1>
+        </div>
+        <button id="btn-mark-all-read" class="btn btn-outline btn-sm">Mark All As Read</button>
+      </div>
+
+      <!-- Filters Bar -->
+      <div class="search-filter-bar" style="margin-bottom: 2.5rem; justify-content: flex-start; gap: 0.5rem;">
+        <button class="filter-btn active" data-filter="all">All Alerts</button>
+        <button class="filter-btn" data-filter="unread">Unread Only</button>
+        <button class="filter-btn" data-filter="qa">Lab & QA</button>
+        <button class="filter-btn" data-filter="shipping">Refills & Orders</button>
+      </div>
+
+      <!-- Notifications Inbox Timeline List -->
+      <div class="notifications-list-container">
+        
+        <!-- Today's Notifications -->
+        <div class="notifications-group-title">Today</div>
+        <div class="notifications-group" role="feed" aria-label="Notifications from Today">
+          
+          <!-- Alert 1: QA complete -->
+          <article class="notification-item-card unread" data-category="qa" tabindex="0">
+            <div class="notification-unread-dot"></div>
+            <div class="notification-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <div class="notification-text-content">
+              <div class="notification-meta-top">
+                <span class="notification-card-title">Batch QA Completed Successfully</span>
+                <span class="notification-card-time">2 hours ago</span>
+              </div>
+              <p class="notification-card-body">Great news! Analytical reports for Soba Batch #SB-2026-07A are verified pure. Heavy metal thresholds are 95% below safe limits. Click here to view the test passport.</p>
+            </div>
+          </article>
+
+          <!-- Alert 2: Ships in 3 days -->
+          <article class="notification-item-card unread" data-category="shipping" tabindex="0">
+            <div class="notification-unread-dot"></div>
+            <div class="notification-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+            </div>
+            <div class="notification-text-content">
+              <div class="notification-meta-top">
+                <span class="notification-card-title">Refill rhythm dispatching in 3 days</span>
+                <span class="notification-card-time">5 hours ago</span>
+              </div>
+              <p class="notification-card-body">Your next Soba Morning Blend jar is scheduled to ship on July 21. If you need to skip this cycle or modify flavors, please adjust settings before July 20.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- This Week's Notifications -->
+        <div class="notifications-group-title">This Week</div>
+        <div class="notifications-group" role="feed" aria-label="Notifications from This Week">
+          
+          <!-- Alert 3: Points Earned -->
+          <article class="notification-item-card unread" data-category="shipping" tabindex="0">
+            <div class="notification-unread-dot"></div>
+            <div class="notification-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <div class="notification-text-content">
+              <div class="notification-meta-top">
+                <span class="notification-card-title">You've Earned 50 Loyalty Points!</span>
+                <span class="notification-card-time">July 10, 2026</span>
+              </div>
+              <p class="notification-card-body">Your recent subscription refill dispatch has added +50 points to your account. You are now just 50 points away from redeeming your next free refill box!</p>
+            </div>
+          </article>
+
+          <!-- Alert 4: Renewed successfully -->
+          <article class="notification-item-card unread" data-category="shipping" tabindex="0">
+            <div class="notification-unread-dot"></div>
+            <div class="notification-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <div class="notification-text-content">
+              <div class="notification-meta-top">
+                <span class="notification-card-title">Subscription Renewed Successfully</span>
+                <span class="notification-card-time">July 10, 2026</span>
+              </div>
+              <p class="notification-card-body">Your monthly Soba plan renewal has processed successfully. Billing invoice SB-INV-0710 has been sent to your primary email address.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Earlier Notifications -->
+        <div class="notifications-group-title">Earlier</div>
+        <div class="notifications-group" role="feed" aria-label="Archived Notifications">
+          
+          <!-- Alert 5: Coffee Brew back in stock -->
+          <article class="notification-item-card" data-category="qa" tabindex="0">
+            <div class="notification-icon-box">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+            </div>
+            <div class="notification-text-content">
+              <div class="notification-meta-top">
+                <span class="notification-card-title">Coffee Brew Flavour Back in Stock</span>
+                <span class="notification-card-time">July 01, 2026</span>
+              </div>
+              <p class="notification-card-body">By popular request: Soba's morning roasted Coffee Brew variant has been freshly ground and packaged. You can now swap your upcoming refill to Coffee Brew in your Account panel.</p>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;">
+          <img src="images/Soba-Logo-Cube.png" alt="Soba Cube" style="height: 34px; width: auto; filter: brightness(0) invert(1);">
+          <img src="images/Soba-Logo.png" alt="Soba Logo" style="height: 20px; width: auto; filter: brightness(0) invert(1);">
+        </div>
+        <p>Honoring Sri Lankan natural heritage and Ayurvedic wisdom. Crafted for daily modern vitality.</p>
+      </div>
+      
+      <div class="footer-links-col">
+        <h4>Companion Portal</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Dashboard</a></li>
+          <li><a href="nutrition.html">Nutrition Passport</a></li>
+          <li><a href="ingredients.html">Ingredients Library</a></li>
+          <li><a href="ritualstory.html">Daily Ritual Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Subscription & Help</h4>
+        <ul class="footer-links">
+          <li><a href="subscription.html">Manage Subscription</a></li>
+          <li><a href="account.html">Account Settings</a></li>
+          <li><a href="notifications.html">Notifications Inbox</a></li>
+          <li><a href="#">Support Hub</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Wellness Whispers</h4>
+        <p>Subscribe to receive seasonal Ayurvedic guides and crop sourcing updates.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to Newsletter!');">
+          <input type="email" placeholder="Your email address" class="newsletter-input" required aria-label="Email for Newsletter">
+          <button type="submit" class="btn-icon" aria-label="Subscribe button">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Soba Wellness Ceylon (Pvt) Ltd. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Twitter">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.4 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

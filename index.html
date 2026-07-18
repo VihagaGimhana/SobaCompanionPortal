@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - SOBA Companion Portal</title>
+  <meta name="description" content="Welcome to your Soba Companion Portal dashboard. Track your daily wellness ritual, subscription refills, and nutritional trace records.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Shared Header -->
+  <header>
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <img src="images/Soba-Logo.png" alt="Soba Logo" class="logo-text">
+        <!-- <span class="logo-tag">Companion</span> -->
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Dashboard</a></li>
+          <li><a href="nutrition.html" class="nav-link">Nutrition Passport</a></li>
+          <li><a href="ingredients.html" class="nav-link">Ingredients</a></li>
+          <li><a href="ritualstory.html" class="nav-link">Ritual Story</a></li>
+          <li><a href="subscription.html" class="nav-link">Subscription</a></li>
+          <li><a href="notifications.html" class="nav-link">Notifications</a></li>
+          <li><a href="account.html" class="nav-link">Account</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="notifications.html" class="action-btn" aria-label="Notifications center">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+          <span class="badge-count">4</span>
+        </a>
+        <a href="account.html" aria-label="Profile settings">
+          <img src="images/profile_avatar.png" alt="User avatar profile picture" class="profile-avatar-nav">
+        </a>
+        <button class="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Dashboard Content -->
+  <main class="container">
+    
+    <!-- Botanical Hero Banner -->
+    <section class="hero-banner" aria-labelledby="welcome-title">
+      <div class="hero-content">
+        <span class="badge badge-primary" style="margin-bottom: 0.75rem;">Premium Member</span>
+        <h1 id="welcome-title">Ayubowan, Vihaga</h1>
+        <p>Welcome back to your Soba ritual sanctuary. Your daily dose of traditional Sri Lankan wellness is primed. Explore today's ritual card, monitor your traceable batches, and manage your Refill Rhythm subscription.</p>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="ritualstory.html" class="btn btn-cta">Continue Reading</a>
+          <a href="nutrition.html" class="btn btn-outline" style="border-color: var(--color-background); color: var(--color-background);">Trace Current Batch</a>
+        </div>
+      </div>
+      <div class="hero-illustration">
+        <img src="images/ritual_breakfast.png" alt="Soba natural bowl ritual pack" style="border-radius: 10px;">
+      </div>
+    </section>
+
+    <!-- Main Dashboard Grid Layout -->
+    <div class="dashboard-grid">
+      
+      <!-- Left Main Column -->
+      <div class="dashboard-main">
+        
+        <!-- Today's Ritual Card -->
+        <section aria-labelledby="ritual-section-title">
+          <div class="section-header">
+            <h2 id="ritual-section-title">Today's Ritual Card</h2>
+            <span class="badge badge-accent">Popup Card</span>
+          </div>
+          
+          <div class="ritual-card-trigger" data-popup-img="images/Ritual_card_front_side.png" aria-label="Open Ritual Card Popup">
+            <div class="ritual-card-trigger-img">
+              <img src="images/Ritual_card_front_side.png" alt="Today's Ritual Card Front - Soba Morning Blend">
+              <div class="ritual-card-trigger-overlay">
+                <span class="btn btn-cta">Enlarge Ritual Card</span>
+              </div>
+            </div>
+          </div>
+          <p class="flip-hint">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+            Click the card to enlarge.
+          </p>
+        </section>
+
+        <!-- Quick Access Navigation -->
+        <section aria-labelledby="quick-access-title">
+          <div class="section-header">
+            <h2 id="quick-access-title">Quick Access</h2>
+          </div>
+          
+          <div class="quick-access-grid">
+            <a href="nutrition.html" class="card quick-card">
+              <div class="quick-card-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+              </div>
+              <span>Nutrition Passport</span>
+            </a>
+            
+            <a href="ingredients.html" class="card quick-card">
+              <div class="quick-card-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+              </div>
+              <span>Ingredient Library</span>
+            </a>
+            
+            <a href="subscription.html" class="card quick-card">
+              <div class="quick-card-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              </div>
+              <span>Subscription</span>
+            </a>
+            
+            <a href="notifications.html" class="card quick-card">
+              <div class="quick-card-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+              </div>
+              <span>Notifications</span>
+            </a>
+            
+            <a href="account.html" class="card quick-card">
+              <div class="quick-card-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              </div>
+              <span>Account settings</span>
+            </a>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right Sidebar Column -->
+      <div class="dashboard-sidebar">
+        
+        <!-- Refill Rhythm Summary Widget -->
+        <article class="widget" aria-labelledby="sub-summary-title">
+          <h3 id="sub-summary-title" class="widget-title">Refill Rhythm Summary</h3>
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-size: 0.9rem; color: var(--color-text-muted); font-weight: 600;">Status:</span>
+              <span class="badge badge-success">Active & Confirmed</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-size: 0.9rem; color: var(--color-text-muted); font-weight: 600;">Current Plan:</span>
+              <span style="font-weight: 700; font-size: 0.95rem;">Soba Daily Ritual (30 Days)</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-size: 0.9rem; color: var(--color-text-muted); font-weight: 600;">Next Delivery:</span>
+              <span style="font-weight: 700; font-size: 0.95rem; color: var(--color-accent);">July 24, 2026</span>
+            </div>
+            <a href="subscription.html" class="btn btn-outline btn-sm" style="margin-top: 0.5rem; width: 100%;">Manage Delivery Schedule</a>
+          </div>
+        </article>
+
+        <!-- Loyalty Program Summary Widget -->
+        <article class="widget" aria-labelledby="loyalty-summary-title">
+          <h3 id="loyalty-summary-title" class="widget-title">Loyalty Rhythm</h3>
+          <div class="loyalty-progress-container">
+            <div class="loyalty-points">
+              <span class="points-number">350</span>
+              <span class="points-label">Rhythm Points</span>
+            </div>
+            <span style="font-size: 0.85rem; font-weight: 700; color: var(--color-primary-dark);">Tier: Sage Guardian</span>
+            
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill"></div>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between;" class="loyalty-next-milestone">
+              <span>Next reward: Free Refill Box</span>
+              <span>50 pts left</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Recent Notification Preview Widget -->
+        <article class="widget" aria-labelledby="notif-preview-title">
+          <h3 id="notif-preview-title" class="widget-title">Latest Alert</h3>
+          <div class="notification-item-card unread" onclick="location.href='notifications.html';" style="padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--color-border-light);">
+            <div class="notification-unread-dot"></div>
+            <div class="notification-text-content">
+              <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px;">
+                <span style="font-weight: 700; font-size: 0.9rem; color: var(--color-primary);">Batch QA Verified</span>
+                <span style="font-size: 0.75rem; color: var(--color-text-muted);">2 hrs ago</span>
+              </div>
+              <p style="font-size: 0.8rem; margin: 0; line-height: 1.4;">Lab analysis report for Soba batch #SB-2026-07A is verified pure & clean.</p>
+            </div>
+          </div>
+          <a href="notifications.html" style="display: block; text-align: center; font-size: 0.85rem; font-weight: 700; margin-top: 1rem;">View All Notifications</a>
+        </article>
+
+        <!-- Recent Activity Log Widget -->
+        <article class="widget" aria-labelledby="activity-title">
+          <h3 id="activity-title" class="widget-title">Recent Activity</h3>
+          <ul class="activity-list">
+            <li class="activity-item">
+              <div class="activity-dot success"></div>
+              <div class="activity-details">
+                <p class="activity-text">Refill Box Shipped (Batch #SB-2026-07A)</p>
+                <span class="activity-time">July 10, 2026 - 10:14 AM</span>
+              </div>
+            </li>
+            <li class="activity-item">
+              <div class="activity-dot cta"></div>
+              <div class="activity-details">
+                <p class="activity-text">Earned +50 Loyalty points (Refill dispatch)</p>
+                <span class="activity-time">July 10, 2026 - 10:14 AM</span>
+              </div>
+            </li>
+            <li class="activity-item">
+              <div class="activity-dot accent"></div>
+              <div class="activity-details">
+                <p class="activity-text">Read story: Sourcing Gotukola in Kurunegala</p>
+                <span class="activity-time">July 08, 2026 - 04:30 PM</span>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;">
+          <img src="images/Soba-Logo-Cube.png" alt="Soba Cube" style="height: 34px; width: auto; filter: brightness(0) invert(1);">
+          <img src="images/Soba-Logo.png" alt="Soba Logo" style="height: 20px; width: auto; filter: brightness(0) invert(1);">
+        </div>
+        <p>Honoring Sri Lankan natural heritage and Ayurvedic wisdom. Crafted for daily modern vitality.</p>
+      </div>
+      
+      <div class="footer-links-col">
+        <h4>Companion Portal</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Dashboard</a></li>
+          <li><a href="nutrition.html">Nutrition Passport</a></li>
+          <li><a href="ingredients.html">Ingredients Library</a></li>
+          <li><a href="ritualstory.html">Daily Ritual Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Subscription & Help</h4>
+        <ul class="footer-links">
+          <li><a href="subscription.html">Manage Subscription</a></li>
+          <li><a href="account.html">Account Settings</a></li>
+          <li><a href="notifications.html">Notifications Inbox</a></li>
+          <li><a href="#">Support Hub</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Wellness Whispers</h4>
+        <p>Subscribe to receive seasonal Ayurvedic guides and crop sourcing updates.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to Newsletter!');">
+          <input type="email" placeholder="Your email address" class="newsletter-input" required aria-label="Email for Newsletter">
+          <button type="submit" class="btn-icon" aria-label="Subscribe button">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Soba Wellness Ceylon (Pvt) Ltd. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Twitter">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.4 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
